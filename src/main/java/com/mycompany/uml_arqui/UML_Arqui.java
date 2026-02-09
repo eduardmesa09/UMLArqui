@@ -11,6 +11,5 @@ public class UML_Arqui {
         profe.setCategoria(CategoriaProfesor.CATEDRATICO);
         profe.setFechaNacimiento(LocalDate.of(1999, 2, 6));
         System.out.println(profe.getCategoria().getDescripcion());
-        System.out.println(profe.getFechaNacimiento());
     }
 }
