@@ -26,6 +26,6 @@ public class ProfesorPlanta extends Profesor{
     }
     
     public Double calcularSalario(){
-        return 0.0;
+        return salarioBase != null ? salarioBase : 0.0;
     }
 }

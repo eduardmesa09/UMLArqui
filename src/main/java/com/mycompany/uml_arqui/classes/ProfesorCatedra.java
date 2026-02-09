@@ -36,6 +36,8 @@ public class ProfesorCatedra extends Profesor{
     }
     
     public Double calcularSalario() {
-        return 0.0;
+        double tarifa = valorHora != null ? valorHora : 0.0;
+        double horas = horasDictadas != null ? horasDictadas : 0.0;
+        return tarifa * horas;
     }
 }
