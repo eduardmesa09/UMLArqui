@@ -53,15 +53,19 @@ public abstract class Profesor extends Persona{
     }
     
     public String getInfo(){
-        return "";
+        return String.format("Profesor %s (%s) - %s", getNombre(), codigoEmpleado,
+                categoria != null ? categoria.getDescripcion() : "Sin categoría");
     }
     
     public void registrar(){
-        
+        if (fechaContratacion == null) {
+            fechaContratacion = LocalDate.now();
+        }
     }
     
     public String consultarCargaAcademica(){
-        return "";
+        return String.format("Profesor %s - Departamento %s", getNombre(),
+                departamento != null ? departamento : "Sin departamento");
     }
 
     public CategoriaProfesor getCategoria() {

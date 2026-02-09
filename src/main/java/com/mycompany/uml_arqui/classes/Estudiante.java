@@ -44,19 +44,28 @@ public class Estudiante extends Persona{
     }
     
     public String getInfo(){
-        return"";
+        return String.format("Estudiante %s (%s) - Estado: %s", getNombre(), codigoEstudiante,
+                estado != null ? estado.getDescripcion() : "Sin estado");
     }
     
     public void registrar(){
-        
+        if (fechaIngreso == null) {
+            fechaIngreso = LocalDate.now();
+        }
+        if (estado == null) {
+            estado = EstadoEstudiante.ACTIVO;
+        }
     }
     
     public Double calcularPromedio(){
-        return 0.0;
+        return promedioAcumulado != null ? promedioAcumulado : 0.0;
     }
     
     public String verificarGrado(){
-        return "";
+        if (estado == null) {
+            return "Estado no definido";
+        }
+        return estado == EstadoEstudiante.GRADUADO ? "Graduado" : "No graduado";
     }
 
     public EstadoEstudiante getEstado() {
