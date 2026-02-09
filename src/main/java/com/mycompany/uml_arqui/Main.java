@@ -4,7 +4,7 @@ import com.mycompany.uml_arqui.classes.ProfesorPlanta;
 import com.mycompany.uml_arqui.enums.CategoriaProfesor;
 import java.time.LocalDate;
 
-public class UML_Arqui {
+public class Main {
 
     public static void main(String[] args) {
         ProfesorPlanta profe= new ProfesorPlanta();
